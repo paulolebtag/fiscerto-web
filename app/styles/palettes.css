@@ -1,0 +1,55 @@
+/* ============================================================
+   Hubfiscal — Paletas whitelabel
+   Troca via atributo [data-palette] no <html> (BrandingProvider).
+   Cada bloco sobrescreve APENAS a escala --primary-*; como todos os
+   papéis semânticos (--action-primary-bg, --ring, --text-link,
+   --surface-primary, --sidebar-*, --chart-1 e o --primary do shadcn)
+   derivam de --primary-*, isso re-tinge TODA a UI (light e dark).
+   'blue' é o padrão (definido em tokens.css :root) — sem bloco aqui.
+   Seletor [data-palette] (não :root) para permitir swatches de preview.
+   ============================================================ */
+
+/* Preto & branco — ação quase-preta, escala neutra (chroma 0) */
+[data-palette="mono"] {
+  --primary-50:  oklch(0.970 0 0);
+  --primary-100: oklch(0.940 0 0);
+  --primary-200: oklch(0.880 0 0);
+  --primary-300: oklch(0.800 0 0);
+  --primary-400: oklch(0.670 0 0);
+  --primary-500: oklch(0.480 0 0);
+  --primary-600: oklch(0.320 0 0);
+  --primary-700: oklch(0.270 0 0);
+  --primary-800: oklch(0.220 0 0);
+  --primary-900: oklch(0.170 0 0);
+  --primary-950: oklch(0.120 0 0);
+}
+
+/* Verde esmeralda — mesmo L/C do azul, hue 155 */
+[data-palette="green"] {
+  --primary-50:  oklch(0.975 0.014 155);
+  --primary-100: oklch(0.945 0.030 155);
+  --primary-200: oklch(0.890 0.060 155);
+  --primary-300: oklch(0.810 0.100 155);
+  --primary-400: oklch(0.700 0.135 155);
+  --primary-500: oklch(0.580 0.150 155);
+  --primary-600: oklch(0.500 0.150 155);
+  --primary-700: oklch(0.430 0.140 155);
+  --primary-800: oklch(0.360 0.120 155);
+  --primary-900: oklch(0.290 0.095 155);
+  --primary-950: oklch(0.220 0.070 155);
+}
+
+/* Amarelo / creme — dourado quente; 600 escuro o suficiente p/ texto branco legível */
+[data-palette="cream"] {
+  --primary-50:  oklch(0.980 0.020 85);
+  --primary-100: oklch(0.955 0.045 82);
+  --primary-200: oklch(0.905 0.080 80);
+  --primary-300: oklch(0.820 0.110 78);
+  --primary-400: oklch(0.710 0.130 74);
+  --primary-500: oklch(0.590 0.130 70);
+  --primary-600: oklch(0.500 0.120 66);
+  --primary-700: oklch(0.430 0.105 62);
+  --primary-800: oklch(0.360 0.088 58);
+  --primary-900: oklch(0.290 0.070 55);
+  --primary-950: oklch(0.220 0.055 52);
+}

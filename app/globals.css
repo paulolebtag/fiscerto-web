@@ -1,0 +1,209 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@import "./styles/tokens.css";
+@import "./styles/palettes.css";
+@import "./styles/components.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ============================================================
+   Shadcn token mapping → Hubfiscal Design System tokens
+   ============================================================
+   Os componentes shadcn-ui em components/ui/* consomem tokens
+   semânticos (--background, --foreground, --primary, etc.).
+   Remapeamos esses tokens para os tokens do Design System hubfiscal
+   (definidos em ./styles/tokens.css), o que aplica o visual novo
+   em TODOS os componentes shadcn sem precisar tocá-los.
+   ============================================================ */
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans-hf);
+  --font-mono: var(--font-mono-hf);
+
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+}
+
+:root {
+  /* Radius — densidade compacta (4px-6px) */
+  --radius: 0.5rem;
+
+  /* Shadcn semantic tokens → Hubfiscal Design System */
+  --background: var(--bg-canvas);
+  --foreground: var(--text-primary);
+
+  --card: var(--bg-surface);
+  --card-foreground: var(--text-primary);
+
+  --popover: var(--bg-surface);
+  --popover-foreground: var(--text-primary);
+
+  /* Primary = azul deep (--primary-600 do DS) */
+  --primary: var(--primary-600);
+  --primary-foreground: var(--neutral-0);
+
+  --secondary: var(--bg-subtle);
+  --secondary-foreground: var(--text-primary);
+
+  --muted: var(--bg-muted);
+  --muted-foreground: var(--text-tertiary);
+
+  --accent: var(--bg-subtle);
+  --accent-foreground: var(--text-primary);
+
+  --destructive: var(--danger-600);
+
+  --border: var(--border-default);
+  --input: var(--border-default);
+  --ring: var(--primary-500);
+
+  /* Charts — cores semânticas do DS */
+  --chart-1: var(--primary-500);
+  --chart-2: var(--success-500);
+  --chart-3: var(--warning-500);
+  --chart-4: var(--danger-500);
+  --chart-5: var(--info-500);
+
+  /* Sidebar */
+  --sidebar: var(--bg-surface);
+  --sidebar-foreground: var(--text-primary);
+  --sidebar-primary: var(--primary-600);
+  --sidebar-primary-foreground: var(--neutral-0);
+  --sidebar-accent: var(--surface-primary);
+  --sidebar-accent-foreground: var(--on-primary);
+  --sidebar-border: var(--border-subtle);
+  --sidebar-ring: var(--primary-500);
+}
+
+.dark {
+  --background: var(--bg-canvas);
+  --foreground: var(--text-primary);
+
+  --card: var(--bg-surface);
+  --card-foreground: var(--text-primary);
+
+  --popover: var(--bg-surface);
+  --popover-foreground: var(--text-primary);
+
+  --primary: var(--primary-500);
+  --primary-foreground: var(--neutral-1000);
+
+  --secondary: var(--bg-subtle);
+  --secondary-foreground: var(--text-primary);
+
+  --muted: var(--bg-muted);
+  --muted-foreground: var(--text-tertiary);
+
+  --accent: var(--bg-subtle);
+  --accent-foreground: var(--text-primary);
+
+  --destructive: var(--danger-500);
+
+  --border: var(--border-default);
+  --input: var(--border-default);
+  --ring: var(--primary-400);
+
+  --chart-1: var(--primary-400);
+  --chart-2: var(--success-400);
+  --chart-3: var(--warning-400);
+  --chart-4: var(--danger-400);
+  --chart-5: var(--info-400);
+
+  --sidebar: var(--bg-surface);
+  --sidebar-foreground: var(--text-primary);
+  --sidebar-primary: var(--primary-500);
+  --sidebar-primary-foreground: var(--neutral-1000);
+  --sidebar-accent: var(--surface-primary);
+  --sidebar-accent-foreground: var(--on-primary);
+  --sidebar-border: var(--border-subtle);
+  --sidebar-ring: var(--primary-400);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: var(--font-sans-hf);
+    font-size: var(--text-md);
+    line-height: var(--leading-normal);
+    color: var(--text-primary);
+    background: var(--bg-canvas);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "cv11", "ss01", "ss03";
+  }
+  button, input, select, textarea { font: inherit; color: inherit; }
+  :focus-visible {
+    outline: none;
+    box-shadow: var(--shadow-focus);
+    border-color: var(--border-focus);
+  }
+}
+
+/* Scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--neutral-300) transparent;
+}
+.dark * {
+  scrollbar-color: var(--neutral-700) transparent;
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: var(--neutral-300);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+.dark ::-webkit-scrollbar-thumb { background: var(--neutral-700); background-clip: content-box; border: 2px solid transparent; }
+::-webkit-scrollbar-thumb:hover { background: var(--neutral-400); background-clip: content-box; border: 2px solid transparent; }
+.dark ::-webkit-scrollbar-thumb:hover { background: var(--neutral-600); background-clip: content-box; border: 2px solid transparent; }
+
+::selection {
+  background: color-mix(in oklab, var(--primary-500) 25%, transparent);
+  color: var(--text-primary);
+}

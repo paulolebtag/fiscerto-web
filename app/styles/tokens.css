@@ -1,0 +1,333 @@
+/* ============================================================
+   Hubfiscal Design System — Tokens
+   ============================================================
+   Source: design system "hubfiscal.digital" (Claude Design)
+   Brand coral reservado para logo/marketing; UI usa azul primary.
+   Light = :root; Dark = .dark.
+   ============================================================ */
+
+:root {
+  /* ----- Brand (reservado para logo/marketing) ----- */
+  --brand-coral-50:  oklch(0.97 0.015 35);
+  --brand-coral-100: oklch(0.94 0.030 35);
+  --brand-coral-200: oklch(0.90 0.050 35);
+  --brand-coral-300: oklch(0.86 0.070 35);
+  --brand-coral-400: oklch(0.83 0.075 35);
+  --brand-coral-500: oklch(0.76 0.090 35);
+  --brand-coral-600: oklch(0.68 0.105 35);
+
+  /* ----- Neutral (slate-tinted, cool) ----- */
+  --neutral-0:    #ffffff;
+  --neutral-25:   oklch(0.992 0.003 250);
+  --neutral-50:   oklch(0.985 0.004 250);
+  --neutral-75:   oklch(0.975 0.005 250);
+  --neutral-100:  oklch(0.965 0.006 250);
+  --neutral-150:  oklch(0.945 0.007 250);
+  --neutral-200:  oklch(0.920 0.008 250);
+  --neutral-300:  oklch(0.870 0.010 250);
+  --neutral-400:  oklch(0.760 0.012 250);
+  --neutral-500:  oklch(0.620 0.014 250);
+  --neutral-600:  oklch(0.500 0.016 250);
+  --neutral-700:  oklch(0.400 0.018 250);
+  --neutral-800:  oklch(0.300 0.020 250);
+  --neutral-850:  oklch(0.240 0.020 250);
+  --neutral-900:  oklch(0.190 0.018 250);
+  --neutral-950:  oklch(0.140 0.016 250);
+  --neutral-1000: oklch(0.090 0.014 250);
+
+  /* ----- Primary (deep blue) ----- */
+  --primary-50:  oklch(0.975 0.014 252);
+  --primary-100: oklch(0.945 0.030 252);
+  --primary-200: oklch(0.890 0.060 252);
+  --primary-300: oklch(0.810 0.100 252);
+  --primary-400: oklch(0.700 0.135 252);
+  --primary-500: oklch(0.580 0.155 252);
+  --primary-600: oklch(0.500 0.160 252); /* base */
+  --primary-700: oklch(0.430 0.150 252);
+  --primary-800: oklch(0.360 0.130 252);
+  --primary-900: oklch(0.290 0.105 252);
+  --primary-950: oklch(0.220 0.080 252);
+
+  /* ----- Semantic: Success ----- */
+  --success-50:  oklch(0.975 0.020 155);
+  --success-100: oklch(0.945 0.045 155);
+  --success-200: oklch(0.890 0.080 155);
+  --success-300: oklch(0.810 0.120 155);
+  --success-400: oklch(0.720 0.145 155);
+  --success-500: oklch(0.620 0.150 155);
+  --success-600: oklch(0.530 0.140 155);
+  --success-700: oklch(0.440 0.120 155);
+  --success-800: oklch(0.360 0.095 155);
+  --success-900: oklch(0.290 0.070 155);
+
+  /* ----- Semantic: Warning ----- */
+  --warning-50:  oklch(0.980 0.022 80);
+  --warning-100: oklch(0.955 0.050 80);
+  --warning-200: oklch(0.910 0.090 80);
+  --warning-300: oklch(0.860 0.130 80);
+  --warning-400: oklch(0.800 0.155 80);
+  --warning-500: oklch(0.745 0.165 75);
+  --warning-600: oklch(0.660 0.155 65);
+  --warning-700: oklch(0.560 0.135 55);
+  --warning-800: oklch(0.450 0.110 50);
+  --warning-900: oklch(0.350 0.085 50);
+
+  /* ----- Semantic: Danger ----- */
+  --danger-50:  oklch(0.975 0.018 25);
+  --danger-100: oklch(0.945 0.040 25);
+  --danger-200: oklch(0.890 0.075 25);
+  --danger-300: oklch(0.815 0.120 25);
+  --danger-400: oklch(0.720 0.160 25);
+  --danger-500: oklch(0.630 0.190 25);
+  --danger-600: oklch(0.555 0.200 25);
+  --danger-700: oklch(0.470 0.180 25);
+  --danger-800: oklch(0.385 0.150 25);
+  --danger-900: oklch(0.310 0.115 25);
+
+  /* ----- Semantic: Info ----- */
+  --info-50:  oklch(0.975 0.018 230);
+  --info-100: oklch(0.945 0.040 230);
+  --info-200: oklch(0.890 0.075 230);
+  --info-300: oklch(0.810 0.115 230);
+  --info-400: oklch(0.720 0.140 230);
+  --info-500: oklch(0.625 0.150 230);
+  --info-600: oklch(0.535 0.145 230);
+  --info-700: oklch(0.450 0.130 230);
+  --info-800: oklch(0.370 0.105 230);
+  --info-900: oklch(0.300 0.080 230);
+
+  /* ============================================================
+     Semantic role mapping (LIGHT)
+     ============================================================ */
+
+  /* Backgrounds */
+  --bg-canvas:      var(--neutral-50);
+  --bg-surface:     var(--neutral-0);
+  --bg-subtle:      var(--neutral-75);
+  --bg-muted:       var(--neutral-100);
+  --bg-emphasis:    var(--neutral-150);
+  --bg-inverse:     var(--neutral-900);
+
+  /* Text */
+  --text-primary:   var(--neutral-900);
+  --text-secondary: var(--neutral-700);
+  --text-tertiary:  var(--neutral-500);
+  --text-disabled:  var(--neutral-400);
+  --text-inverse:   var(--neutral-0);
+  --text-link:      var(--primary-600);
+  --text-link-hover:var(--primary-700);
+
+  /* Borders */
+  --border-subtle:   var(--neutral-150);
+  --border-default:  var(--neutral-200);
+  --border-strong:   var(--neutral-300);
+  --border-inverse:  var(--neutral-700);
+  --border-focus:    var(--primary-500);
+
+  /* Interactive — primary */
+  --action-primary-bg:         var(--primary-600);
+  --action-primary-bg-hover:   var(--primary-700);
+  --action-primary-bg-active:  var(--primary-800);
+  --action-primary-fg:         var(--neutral-0);
+
+  /* Interactive — secondary (outline) */
+  --action-secondary-bg:        var(--neutral-0);
+  --action-secondary-bg-hover:  var(--neutral-75);
+  --action-secondary-bg-active: var(--neutral-100);
+  --action-secondary-fg:        var(--neutral-800);
+  --action-secondary-border:    var(--neutral-200);
+
+  /* Interactive — ghost/tertiary */
+  --action-ghost-bg-hover:   var(--neutral-100);
+  --action-ghost-bg-active:  var(--neutral-150);
+  --action-ghost-fg:         var(--neutral-800);
+
+  /* Interactive — destructive */
+  --action-danger-bg:        var(--danger-600);
+  --action-danger-bg-hover:  var(--danger-700);
+  --action-danger-bg-active: var(--danger-800);
+  --action-danger-fg:        var(--neutral-0);
+
+  /* Status surfaces (soft fills) */
+  --surface-success: var(--success-50);
+  --surface-warning: var(--warning-50);
+  --surface-danger:  var(--danger-50);
+  --surface-info:    var(--info-50);
+  --surface-primary: var(--primary-50);
+
+  --on-success: var(--success-800);
+  --on-warning: var(--warning-800);
+  --on-danger:  var(--danger-800);
+  --on-info:    var(--info-800);
+  --on-primary: var(--primary-800);
+
+  /* Shadows */
+  --shadow-xs: 0 1px 1px 0 rgb(15 23 42 / 0.04);
+  --shadow-sm: 0 1px 2px 0 rgb(15 23 42 / 0.06), 0 1px 1px -1px rgb(15 23 42 / 0.04);
+  --shadow-md: 0 4px 8px -2px rgb(15 23 42 / 0.08), 0 2px 4px -2px rgb(15 23 42 / 0.04);
+  --shadow-lg: 0 12px 24px -6px rgb(15 23 42 / 0.10), 0 4px 8px -4px rgb(15 23 42 / 0.06);
+  --shadow-xl: 0 24px 48px -12px rgb(15 23 42 / 0.18);
+  --shadow-focus: 0 0 0 3px color-mix(in oklab, var(--primary-500) 25%, transparent);
+  --shadow-focus-danger: 0 0 0 3px oklch(0.630 0.190 25 / 0.25);
+
+  /* Radius */
+  --radius-none: 0;
+  --radius-xs:   2px;
+  --radius-sm:   4px;
+  --radius-md:   6px;
+  --radius-lg:   8px;
+  --radius-xl:   12px;
+  --radius-2xl:  16px;
+  --radius-full: 9999px;
+
+  /* Spacing scale (4px base) */
+  --space-0:    0;
+  --space-px:   1px;
+  --space-0_5:  2px;
+  --space-1:    4px;
+  --space-1_5:  6px;
+  --space-2:    8px;
+  --space-2_5:  10px;
+  --space-3:    12px;
+  --space-3_5:  14px;
+  --space-4:    16px;
+  --space-5:    20px;
+  --space-6:    24px;
+  --space-7:    28px;
+  --space-8:    32px;
+  --space-10:   40px;
+  --space-12:   48px;
+  --space-14:   56px;
+  --space-16:   64px;
+  --space-20:   80px;
+
+  /* Type scale */
+  --font-sans-hf: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono-hf: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --text-2xs:  10px;
+  --text-xs:   11px;
+  --text-sm:   12px;
+  --text-md:   13px;
+  --text-base: 14px;
+  --text-lg:   16px;
+  --text-xl:   18px;
+  --text-2xl:  22px;
+  --text-3xl:  28px;
+  --text-4xl:  36px;
+  --text-5xl:  48px;
+
+  --leading-tight:  1.2;
+  --leading-snug:   1.35;
+  --leading-normal: 1.5;
+  --leading-relaxed:1.65;
+
+  --tracking-tight:  -0.01em;
+  --tracking-normal: 0;
+  --tracking-wide:   0.02em;
+  --tracking-caps:   0.06em;
+
+  /* Z-index */
+  /* Ordem semântica: base < sticky < dropdown < overlay < modal < toast < tooltip.
+     dropdown/menu/select PRECISAM ficar ACIMA das barras sticky (topbar/abas, z 100) —
+     senão o menu do avatar/select some atrás das barras ao abrir. */
+  --z-base:     1;
+  --z-sticky:   100;
+  --z-dropdown: 200;
+  --z-overlay:  900;
+  --z-modal:    1000;
+  /* popover/dropdown ABERTO DENTRO de um modal precisa ficar ACIMA do modal (1000) — senão
+     o dropdown de um Combobox/Select some atrás do próprio modal. Fica abaixo do toast. */
+  --z-popover:  1050;
+  --z-toast:    1100;
+  --z-tooltip:  1200;
+
+  /* Motion */
+  --ease-out:     cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in-out:  cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast:     120ms;
+  --dur-base:     180ms;
+  --dur-slow:     280ms;
+
+  /* Component-specific */
+  --row-height-compact:   32px;
+  --row-height-comfort:   40px;
+  --row-height-spacious:  48px;
+
+  --control-height-xs: 22px;
+  --control-height-sm: 28px;
+  --control-height-md: 32px;
+  --control-height-lg: 40px;
+}
+
+.dark {
+  /* Backgrounds */
+  --bg-canvas:      var(--neutral-950);
+  --bg-surface:     var(--neutral-900);
+  --bg-subtle:      var(--neutral-850);
+  --bg-muted:       var(--neutral-800);
+  --bg-emphasis:    var(--neutral-700);
+  --bg-inverse:     var(--neutral-50);
+
+  /* Text */
+  --text-primary:   var(--neutral-50);
+  --text-secondary: var(--neutral-300);
+  --text-tertiary:  var(--neutral-400);
+  --text-disabled:  var(--neutral-600);
+  --text-inverse:   var(--neutral-900);
+  --text-link:      var(--primary-400);
+  --text-link-hover:var(--primary-300);
+
+  /* Borders */
+  --border-subtle:   var(--neutral-850);
+  --border-default:  var(--neutral-800);
+  --border-strong:   var(--neutral-700);
+  --border-inverse:  var(--neutral-200);
+  --border-focus:    var(--primary-400);
+
+  /* Interactive — primary */
+  --action-primary-bg:         var(--primary-500);
+  --action-primary-bg-hover:   var(--primary-400);
+  --action-primary-bg-active:  var(--primary-300);
+  --action-primary-fg:         var(--neutral-1000);
+
+  /* Interactive — secondary */
+  --action-secondary-bg:        var(--neutral-850);
+  --action-secondary-bg-hover:  var(--neutral-800);
+  --action-secondary-bg-active: var(--neutral-700);
+  --action-secondary-fg:        var(--neutral-100);
+  --action-secondary-border:    var(--neutral-800);
+
+  /* Interactive — ghost */
+  --action-ghost-bg-hover:   var(--neutral-850);
+  --action-ghost-bg-active:  var(--neutral-800);
+  --action-ghost-fg:         var(--neutral-100);
+
+  /* Interactive — destructive */
+  --action-danger-bg:        var(--danger-500);
+  --action-danger-bg-hover:  var(--danger-400);
+  --action-danger-bg-active: var(--danger-300);
+  --action-danger-fg:        var(--neutral-1000);
+
+  /* Status surfaces */
+  --surface-success: oklch(0.290 0.070 155 / 0.5);
+  --surface-warning: oklch(0.350 0.085 50 / 0.5);
+  --surface-danger:  oklch(0.310 0.115 25 / 0.5);
+  --surface-info:    oklch(0.300 0.080 230 / 0.5);
+  --surface-primary: oklch(0.290 0.105 252 / 0.5);
+
+  --on-success: var(--success-200);
+  --on-warning: var(--warning-200);
+  --on-danger:  var(--danger-200);
+  --on-info:    var(--info-200);
+  --on-primary: var(--primary-200);
+
+  /* Shadows */
+  --shadow-xs: 0 1px 1px 0 rgb(0 0 0 / 0.25);
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.4), 0 1px 1px -1px rgb(0 0 0 / 0.3);
+  --shadow-md: 0 4px 8px -2px rgb(0 0 0 / 0.5), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+  --shadow-lg: 0 12px 24px -6px rgb(0 0 0 / 0.55), 0 4px 8px -4px rgb(0 0 0 / 0.35);
+  --shadow-xl: 0 24px 48px -12px rgb(0 0 0 / 0.7);
+  --shadow-focus: 0 0 0 3px color-mix(in oklab, var(--primary-400) 30%, transparent);
+  --shadow-focus-danger: 0 0 0 3px oklch(0.720 0.160 25 / 0.30);
+}
